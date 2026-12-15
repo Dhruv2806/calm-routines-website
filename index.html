@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Calm Routines – Website Concept (Practice Project)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Practice landing page concept: responsive, accessible and fast.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top">Calm Routines</a>
+  <nav aria-label="Main">
+   <ul id="menu">
+    <li><a href="#routine">Try a routine</a></li>
+    <li><a href="#features">How it helps</a></li>
+    <li><a href="#progress">Progress</a></li>
+    <li><a href="#faq">FAQ</a></li>
+   </ul>
+  </nav>
+  <div class="tools">
+   <button class="btn ghost" id="theme" type="button" aria-pressed="false">Dark mode</button>
+   <button class="btn ghost menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+ </div>
+</header>
+
+<main id="main">
+ <div class="wrap hero" id="top">
+  <div>
+   <h1>Start the day without having to decide what’s next.</h1>
+   <p class="lead">A concept landing page for a routine app built for ADHD brains. Your morning steps show up on their own, one clear list at a time.</p>
+   <div class="cta">
+    <a class="btn" href="#routine">Try a morning routine</a>
+    <a class="btn ghost" href="#features">See how it helps</a>
+   </div>
+  </div>
+  <div class="panel routine" id="routine" aria-labelledby="rt">
+   <h3 id="rt"><span>Morning routine</span><span id="count">0 of 5</span></h3>
+   <div class="track" role="progressbar" aria-labelledby="rt" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="bar"><div class="fill" id="fill"></div></div>
+   <ul id="list">
+    <li><label><input type="checkbox"><span>Drink a glass of water</span></label></li>
+    <li><label><input type="checkbox"><span>10 minutes of movement</span></label></li>
+    <li><label><input type="checkbox"><span>Take medication or vitamins</span></label></li>
+    <li><label><input type="checkbox"><span>Eat breakfast</span></label></li>
+    <li><label><input type="checkbox"><span>Pick today’s one main task</span></label></li>
+   </ul>
+   <p id="msg" aria-live="polite">Tick a step to begin.</p>
+  </div>
+ </div>
+
+ <section id="features" class="wrap reveal">
+  <h2>Built to cut friction</h2>
+  <div class="grid">
+   <div class="panel"><h3>Fewer decisions</h3><p>Your chosen routines appear automatically each morning, evening and break.</p></div>
+   <div class="panel"><h3>Fewer distractions</h3><p>Block distracting sites and apps on every device, not only one.</p></div>
+   <div class="panel"><h3>Clear feedback</h3><p>See weekly breaks, routine completion and time worked at a glance.</p></div>
+  </div>
+ </section>
+
+ <section id="progress" class="wrap two reveal">
+  <div>
+   <h2>See your week at a glance</h2>
+   <p>Knowing where you stand makes it easier to keep going. This chart is plain HTML and CSS, so it loads fast and works with a screen reader.</p>
+  </div>
+  <div class="panel" role="img" aria-label="Bar chart of routine steps completed: Monday 3, Tuesday 4, Wednesday 2, Thursday 5, Friday 4, Saturday 1, Sunday 3 out of 5.">
+   <div class="week" aria-hidden="true">
+    <div style="height:60%"></div><div style="height:80%"></div><div style="height:40%"></div><div style="height:100%"></div><div style="height:80%"></div><div style="height:20%"></div><div style="height:60%"></div>
+   </div>
+   <div class="days" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+  </div>
+ </section>
+
+ <section id="faq" class="wrap reveal">
+  <h2>Questions</h2>
+  <details><summary>Who is this for?</summary><p>People with ADHD or ASD, and anyone who finds it hard to start the day.</p></details>
+  <details><summary>Does it work on my phone?</summary><p>Yes. This page is responsive, and the app is designed to work across devices.</p></details>
+  <details><summary>Is this the real Focus Bear website?</summary><p>No. It’s an independent practice project made to show frontend skills.</p></details>
+ </section>
+</main>
+
+<footer><div class="wrap">Practice project by Dhruv Maheta. Not an official Focus Bear page.</div></footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
