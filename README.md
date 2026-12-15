@@ -2,7 +2,7 @@
 
 A responsive, accessible landing page concept for an ADHD-friendly routine app. Built as a practice project for a Website Developer Internship application.
 
-**Live demo:** https://YOUR-USERNAME.github.io/calm-routines-website/
+**Live demo:** https://Dhruv2806.github.io/calm-routines-website/
 
 > Independent practice project. Not an official Focus Bear page.
 
